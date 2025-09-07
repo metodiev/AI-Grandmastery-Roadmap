@@ -11,32 +11,32 @@ A structured learning journey from Algebra to AI Grandmaster.
 
 ### Algebra
 - [ ] Functions, polynomials, equations, inequalities
-- [ ] Exponentials & logarithms
-- [ ] Sequences & series
+- [ ] Exponentials and logarithms
+- [ ] Sequences and series
 
 ### Trigonometry
 - [ ] Unit circle, sine/cosine/tangent
-- [ ] Identities & inverse functions
+- [ ] Identities and inverse functions
 - [ ] Applications in signal processing
 
 ### Calculus
-- [ ] Limits & continuity
-- [ ] Differentiation (single & multivariable)
-- [ ] Integration (definite & indefinite)
+- [ ] Limits and continuity
+- [ ] Differentiation (single and multivariable)
+- [ ] Integration (definite and indefinite)
 - [ ] Partial derivatives, gradient, Jacobian, Hessian
 
 ### Linear Algebra
-- [ ] Vectors, matrices, dot & cross product
+- [ ] Vectors, matrices, dot and cross product
 - [ ] Determinants, rank, inverse
-- [ ] Eigenvalues & eigenvectors
+- [ ] Eigenvalues and eigenvectors
 - [ ] Singular Value Decomposition (SVD)
-- [ ] Applications in PCA & neural networks
+- [ ] Applications in PCA and neural networks
 
-### Probability & Statistics
-- [ ] Random variables & distributions (Normal, Bernoulli, Poisson)
+### Probability and Statistics
+- [ ] Random variables and distributions (Normal, Bernoulli, Poisson)
 - [ ] Bayes’ theorem
 - [ ] Expectation, variance, covariance
-- [ ] Hypothesis testing & confidence intervals
+- [ ] Hypothesis testing and confidence intervals
 
 ### Optimization Basics
 - [ ] Convex vs non-convex functions
@@ -46,7 +46,7 @@ A structured learning journey from Algebra to AI Grandmaster.
 
 ## Example Tasks
 - [ ] Solve 100 algebra/calculus problems
-- [ ] Implement matrix multiplication & inversion from scratch
+- [ ] Implement matrix multiplication and inversion from scratch
 - [ ] Simulate probability distributions in Python
 - [ ] Visualize gradient descent on a 3D surface
 
@@ -64,11 +64,11 @@ A structured learning journey from Algebra to AI Grandmaster.
 - [ ] Python (NumPy, pandas, matplotlib)
 - [ ] Optional: Java, Rust, or C++
 
-### Data Structures & Algorithms
+### Data Structures and Algorithms
 - [ ] Arrays, linked lists, stacks, queues
 - [ ] Trees, graphs, hashmaps
 - [ ] Sorting, searching
-- [ ] Recursion & dynamic programming
+- [ ] Recursion and dynamic programming
 
 ### Numerical Computing
 - [ ] Vectorized operations in NumPy
@@ -78,14 +78,14 @@ A structured learning journey from Algebra to AI Grandmaster.
 ### Software Engineering Practices
 - [ ] Git/GitHub (commits, branches, pull requests)
 - [ ] Testing frameworks (pytest, JUnit)
-- [ ] Debugging & profiling
+- [ ] Debugging and profiling
 - [ ] Writing clean, modular code
 
 
 
 ## Example Tasks
 - [ ] Write your own linked list and binary search tree
-- [ ] Implement quicksort & mergesort
+- [ ] Implement quicksort and mergesort
 - [ ] Build a CLI calculator in Python
 - [ ] Contribute to a small open-source repo
 
@@ -99,7 +99,7 @@ A structured learning journey from Algebra to AI Grandmaster.
 
 ### Supervised Learning
 - [ ] Linear regression, logistic regression
-- [ ] Decision trees & random forests
+- [ ] Decision trees and random forests
 - [ ] k-Nearest Neighbors (kNN)
 - [ ] Support Vector Machines (SVM)
 
@@ -142,7 +142,7 @@ A structured learning journey from Algebra to AI Grandmaster.
 
 ### Neural Networks
 - [ ] Perceptron, multilayer perceptron (MLP)
-- [ ] Backpropagation math & intuition
+- [ ] Backpropagation math and intuition
 - [ ] Activation functions (ReLU, sigmoid, tanh, GELU)
 
 ### Optimization
@@ -156,7 +156,7 @@ A structured learning journey from Algebra to AI Grandmaster.
 
 ### RNNs (Recurrent Neural Networks)
 - [ ] LSTMs, GRUs
-- [ ] Applications in time-series & NLP
+- [ ] Applications in time-series and NLP
 
 ### Transformers
 - [ ] Self-attention mechanism
@@ -189,7 +189,7 @@ A structured learning journey from Algebra to AI Grandmaster.
 ### Large Language Models (LLMs)
 - [ ] GPT, BERT, LLaMA architecture
 - [ ] Fine-tuning (LoRA, PEFT, RLHF)
-- [ ] Prompt engineering & evaluation
+- [ ] Prompt engineering and evaluation
 
 ### Generative Models
 - [ ] Variational Autoencoders (VAEs)
@@ -211,7 +211,7 @@ A structured learning journey from Algebra to AI Grandmaster.
 
 ### MLOps
 - [ ] Model deployment (Docker, Kubernetes)
-- [ ] Monitoring & retraining pipelines
+- [ ] Monitoring and retraining pipelines
 - [ ] ML in production at scale
 
 
@@ -236,7 +236,7 @@ A structured learning journey from Algebra to AI Grandmaster.
 
 ### Research Practice
 - [ ] Read, summarize, and reproduce top papers (NeurIPS, ICLR, CVPR)
-- [ ] Stay updated with arXiv & Papers with Code
+- [ ] Stay updated with arXiv and Papers with Code
 
 ### Custom Architectures
 - [ ] Invent new neural layers
@@ -245,14 +245,14 @@ A structured learning journey from Algebra to AI Grandmaster.
 ### Systems Engineering
 - [ ] Distributed training (DeepSpeed, Horovod)
 - [ ] Efficient fine-tuning (parameter-efficient training)
-- [ ] Scaling laws & compute optimization
+- [ ] Scaling laws and compute optimization
 
-### AI Ethics & Safety
-- [ ] Interpretability & explainability
-- [ ] Fairness & bias mitigation
-- [ ] Alignment & safety research
+### AI Ethics and Safety
+- [ ] Interpretability and explainability
+- [ ] Fairness and bias mitigation
+- [ ] Alignment and safety research
 
-### Community & Contribution
+### Community and Contribution
 - [ ] Publish open-source frameworks
 - [ ] Write technical blogs/papers
 - [ ] Mentor others in AI
