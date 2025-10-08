@@ -1,7 +1,5 @@
 <!-- ====== Badges (centered) ====== -->
 <p align="center">
-  <!-- Example badges using Shields.io -->
-  <img src="https://img.shields.io/badge/AI-Grandmastery-Roadmap-FF6F00?style=for-the-badge&logo=brain&logoColor=white" alt="AI Grandmastery Roadmap" />
   <img src="https://img.shields.io/badge/Artificial_Intelligence-00BFFF?style=for-the-badge&logo=openai&logoColor=white" alt="AI" />
   <img src="https://img.shields.io/badge/Tutorials-FFA500?style=for-the-badge&logo=bookstack&logoColor=white" alt="Tutorials" />
 </p>
