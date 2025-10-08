@@ -1,3 +1,12 @@
+<!-- ====== Badges (centered) ====== -->
+<p align="center">
+  <!-- Example badges using Shields.io -->
+  <img src="https://img.shields.io/badge/AI-Grandmastery-Roadmap-FF6F00?style=for-the-badge&logo=brain&logoColor=white" alt="AI Grandmastery Roadmap" />
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-00BFFF?style=for-the-badge&logo=openai&logoColor=white" alt="AI" />
+  <img src="https://img.shields.io/badge/Tutorials-FFA500?style=for-the-badge&logo=bookstack&logoColor=white" alt="Tutorials" />
+</p>
+
+
 # AI-Grandmastery-Roadmap
 A structured learning journey from Algebra to AI Grandmaster.
 
@@ -90,7 +99,7 @@ A structured learning journey from Algebra to AI Grandmaster.
 - [ ] Contribute to a small open-source repo
 
 
-# 🤖 Phase 3: Core Machine Learning
+# Phase 3: Core Machine Learning
 
 **Goal:** Understand classical ML before deep learning.
 
